@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1022620815638",
+    "project_id": "tour-app-dhivya-19499",
+    "storage_bucket": "tour-app-dhivya-19499.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1022620815638:android:bbfb7146c67b2b709a4037",
+        "android_client_info": {
+          "package_name": "com.example.tour_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAFQCqAcikRPgzgH2zS6b0o0cxm-kgaKas"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
